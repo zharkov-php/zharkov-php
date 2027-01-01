@@ -1,3 +1,5 @@
+![Andrii Zharkov: PHP, Go, Python, AI Agents and RAG](./banner.gif)
+
 # Andrii Zharkov
 
 ### Senior Backend & AI Engineer | PHP, Go, Python | SaaS Architecture, AI Agents & RAG
@@ -32,7 +34,6 @@ AI agents that answer customers from a company's own knowledge base on its websi
 - **My work:** platform architecture, independent Go services, database models and API contracts.
 - **AI:** RAG pipelines, vector search, multi-model LLM orchestration and usage analytics.
 - **SaaS core:** tenant isolation, role-based access, subscriptions, usage quotas and billing.
-- **In development:** Shopify integration.
 
 `Go` `PostgreSQL` `pgvector` `Redis` `ClickHouse` `Next.js` `React Native` `Docker` `AWS` `Stripe`
 
