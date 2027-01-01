@@ -1,6 +1,6 @@
 # Andrii Zharkov
 
-### Senior Backend & AI Engineer | PHP, Go | SaaS Architecture, AI Agents & RAG
+### Senior Backend & AI Engineer | PHP, Go, Python | SaaS Architecture, AI Agents & RAG
 
 I design and build backend systems, SaaS platforms and APIs in **PHP (Laravel)** and **Go (Golang)**, and bring AI agents, RAG and LLM integrations into production products.
 
