@@ -56,25 +56,15 @@ An agent can give a safe-looking answer and still do something unsafe. CHPOKAI c
 
 `Python` `FastAPI` `Temporal` `PostgreSQL` `Playwright` `Next.js` `Docker`
 
-### [AI Agent Black Box](https://github.com/zharkov-php/ai-agent-black-box): open-source flight recorder for AI agents
+### [XIK](https://xik.app): product and AI engineering lab
 
-A Go backend that records an agent run as an ordered event stream, so its model calls, tool calls, cost, security findings and failures can be reconstructed later.
+The lab where I design and build my own SaaS products and AI tools, from the first idea to production support. ARIXIK, Job Follow and CHPOKAI are all part of it.
 
-- **Data safety:** sensitive data is redacted before storage, and API keys are scoped.
-- **Analysis:** rule-based prompt-injection signals and decimal-safe token cost accounting.
-- **Operations:** Prometheus metrics, correlated logs, integration tests and CI. Runs locally with `make demo`.
+- **My work:** technical architecture, service boundaries, product requirements and roadmaps.
+- **Backend:** distributed systems, asynchronous workers and event-driven data processing.
+- **Operations:** centralized monitoring and logging, infrastructure automation and deployment.
 
-`Go` `PostgreSQL` `REST API` `Prometheus` `Docker` `GitHub Actions`
-
-### [AI Operations Platform](https://github.com/zharkov-php/ai-operations-platform): open-source LLM cost analysis
-
-A portfolio project that tracks LLM usage and cost per workload and suggests cheaper ways to run it, with the evidence behind each suggestion.
-
-- **Backend:** Go API and workers, organization-scoped authentication, versioned model pricing and budget alerts.
-- **Decisions:** deterministic recommendations with human approval; estimated and verified savings are reported separately.
-- **Clients:** Next.js dashboard and Expo mobile app, with typed API bindings. The demo runs on seeded data.
-
-`Go` `PostgreSQL` `Redis` `OpenAPI` `Next.js` `Expo` `GitHub Actions`
+`PHP` `Laravel` `Go` `PostgreSQL` `Redis` `RabbitMQ` `Next.js` `Docker` `AWS` `OpenTelemetry`
 
 ---
 
