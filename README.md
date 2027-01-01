@@ -75,6 +75,8 @@ The lab where I design and build my own SaaS products and AI tools, from the fir
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-C6302B?style=flat-square&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-D95000?style=flat-square&logo=rabbitmq&logoColor=white)
@@ -86,7 +88,7 @@ The lab where I design and build my own SaaS products and AI tools, from the fir
 - **Identity and access:** Keycloak, OpenID Connect (OIDC), SAML 2.0, SSO, JWT/JWKS
 - **Cloud and delivery:** AWS, Docker, Terraform, GitHub Actions (CI/CD)
 - **Observability:** Grafana, Prometheus, Loki, Tempo, OpenTelemetry
-- **Also work with:** TypeScript, Vue.js, Python, Symfony
+- **Also work with:** TypeScript, Vue.js, Symfony
 
 ---
 
